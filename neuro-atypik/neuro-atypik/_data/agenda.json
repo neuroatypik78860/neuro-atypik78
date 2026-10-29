@@ -1,28 +1,59 @@
-   {
-  "events": [
-    
     {
-      "day": "28",
-      "month": "Oct",
-      "tag": "Atelier",
-      "title": "Atelier ferme pédagogique et médiation par l'animal",
-      "description": "2 sessions : le matin à partir de 10h et l'après-midi à partir de 14h30.",
-      "color": "blue"
-    },
+  "events": [
     {
       "day": "10",
       "month": "Nov",
       "tag": "Boost'Parents",
       "title": "6ème rencontre Boost'Parents",
-      "description": "Rejoignez-nous pour notre 6ème rencontre Boost'Parents !",
+      "description": "Mardi 10 novembre : rejoignez-nous pour notre 6ème rencontre Boost'Parents !",
       "color": "pink"
     },
     {
       "day": "18",
       "month": "Nov",
       "tag": "Atelier",
-      "title": "Atelier Neuro Atypik 78 : Méthode Barkley",
-      "description": "Venez découvrir notre premier atelier consacré à la Méthode Barkley.",
+      "title": "Atelier Méthode Barkley",
+      "description": "Mercredi 18 novembre : atelier animé par Charlotte de Samie.",
+      "color": "blue"
+    },
+    {
+      "day": "09",
+      "month": "Déc",
+      "tag": "Boost'Parents",
+      "title": "7ème rencontre Boost'Parents",
+      "description": "Mercredi 9 décembre : rejoignez-nous pour notre 7ème rencontre Boost'Parents !",
+      "color": "pink"
+    },
+    {
+      "day": "16",
+      "month": "Déc",
+      "tag": "Atelier",
+      "title": "Introduction à la méthode A.B.A",
+      "description": "Mercredi 16 décembre : atelier animé par Sara Mecheri.",
+      "color": "blue"
+    },
+    {
+      "day": "06",
+      "month": "Jan",
+      "tag": "Atelier",
+      "title": "Atelier troubles neurovisuels",
+      "description": "Mercredi 6 janvier : atelier animé par Amélie de Villèle.",
+      "color": "blue"
+    },
+    {
+      "day": "09",
+      "month": "Jan",
+      "tag": "Atelier",
+      "title": "Atelier CV de présentation",
+      "description": "Samedi 9 janvier : atelier animé par Audrey Bouillet Descamps.",
+      "color": "blue"
+    },
+    {
+      "day": "16",
+      "month": "Jan",
+      "tag": "Atelier",
+      "title": "Atelier CV de présentation",
+      "description": "Samedi 16 janvier : atelier animé par Audrey Bouillet Descamps.",
       "color": "blue"
     }
   ]
