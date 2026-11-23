@@ -1,21 +1,5 @@
-    {
+   {
   "events": [
-    {
-      "day": "10",
-      "month": "Nov",
-      "tag": "Boost'Parents",
-      "title": "6ème rencontre Boost'Parents",
-      "description": "Mardi 10 novembre : rejoignez-nous pour notre 6ème rencontre Boost'Parents !",
-      "color": "pink"
-    },
-    {
-      "day": "18",
-      "month": "Nov",
-      "tag": "Atelier",
-      "title": "Atelier Méthode Barkley",
-      "description": "Mercredi 18 novembre : atelier animé par Charlotte de Samie.",
-      "color": "blue"
-    },
     {
       "day": "09",
       "month": "Déc",
@@ -30,6 +14,14 @@
       "tag": "Atelier",
       "title": "Introduction à la méthode A.B.A",
       "description": "Mercredi 16 décembre : atelier animé par Sara Mecheri.",
+      "color": "blue"
+    },
+    {
+      "day": "19",
+      "month": "Déc",
+      "tag": "Atelier",
+      "title": "Atelier créatif pour les enfants",
+      "description": "Samedi 19 décembre : atelier créatif pour les enfants animé par Ilona Amar.",
       "color": "blue"
     },
     {
@@ -55,6 +47,14 @@
       "title": "Atelier CV de présentation",
       "description": "Samedi 16 janvier : atelier animé par Audrey Bouillet Descamps.",
       "color": "blue"
+    },
+    {
+      "day": "20",
+      "month": "Jan",
+      "tag": "Boost'Parents",
+      "title": "8ème rencontre Boost'Parents",
+      "description": "Mercredi 20 janvier : rejoignez-nous pour notre 8ème rencontre Boost'Parents !",
+      "color": "pink"
     }
   ]
 }
