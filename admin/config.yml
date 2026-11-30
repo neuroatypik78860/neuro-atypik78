@@ -132,7 +132,7 @@ collections:
               - { label: "Bio (survol)", name: "bio", widget: "text" }
               - { label: "Photo (nom du fichier)", name: "photo", widget: "string", hint: "Ex: vanessa.jpg — le fichier doit être dans le dossier images/" }
 
-  # ── ADHÉSION ─────────────────────────────────────────────────────────
+ # ── ADHÉSION ─────────────────────────────────────────────────────────
   - name: "adhesion"
     label: "🤝 Adhésion"
     files:
@@ -144,18 +144,6 @@ collections:
           - { label: "Tarif famille (€)", name: "tarif_famille", widget: "string", default: "30" }
           - { label: "Tarif individuel (€)", name: "tarif_individuel", widget: "string", default: "15" }
           - { label: "Texte d'introduction", name: "intro", widget: "text" }
-<div class="don-bloc" style="max-width:640px;margin:48px auto 0;padding:32px 24px;text-align:center;border:2px dashed #d9d9d9;border-radius:16px;">
-  <h3 style="margin:0 0 8px;">💛 Faire un don</h3>
-  <p style="margin:0 0 20px;">
-    Vous ne souhaitez pas adhérer, ou vous voulez aller plus loin ?
-    Un don, même modeste, nous aide à organiser nos ateliers et nos rencontres.
-  </p>
-  <a href="https://www.helloasso.com/associations/neuro-atypik-78/formulaires/1"
-     target="_blank" rel="noopener"
-     style="display:inline-block;padding:12px 28px;border-radius:999px;background:#e8508f;color:#fff;font-weight:600;text-decoration:none;">
-    Un don pour faire avancer la neurodiversité !
-  </a>
-</div>
       
   # ── CONTACT ──────────────────────────────────────────────────────────
   - name: "contact"
